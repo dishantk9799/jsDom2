@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+div{
+  display: flex;
+
+  gap: 20px;
+}
+
+
+img{
+    height: 250px;
+    width: 200px;
+    background-color: gray;
+    object-fit: cover;
+}
+button{
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+}
