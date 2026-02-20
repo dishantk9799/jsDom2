@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background: black;
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: sans-serif;
+}
+
+button{
+    padding: 10px 20px;
+    background: linear-gradient(to right, red, blue);
+    color: white;
+    font-size: 20px;
+}
+
+.numbers {
+  display: flex;
+  gap: 15px;
+}
+
+.box {
+  width: 80px;
+  height: 80px;
+  background: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  border-radius: 10px;
+}
